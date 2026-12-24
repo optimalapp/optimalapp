@@ -8,7 +8,7 @@ Ruby · Rails · Go · PostgreSQL · React Native · scraping · automation · A
 
 ## Skills
 
-**Backend:** Ruby on Rails (API mode, Action Cable, Solid Queue, GoodJob), Go, PostgreSQL + PostGIS, REST and WebSocket APIs  
+**Backend:** Ruby on Rails (API mode, Action Cable, Solid Queue, GoodJob), Go, Python, PostgreSQL + PostGIS, REST and WebSocket APIs  
 **Mobile:** React Native with Expo and TypeScript (Expo Router, EAS builds), Android first  
 **Trading systems:** Binance USDⓈ-M futures API, order lifecycle and risk rules, fee- and funding-aware targets, simulators and backtests  
 **Bots and automation:** Telegram bots and channels (Stars subscriptions), data pipelines, translation and OCR, video rendering with Remotion  
