@@ -1,6 +1,6 @@
 # Stanislav Leasenco
 
-Ruby on Rails backend engineer · Chișinău, Moldova
+Product engineer · backend, mobile and AI agents · Chișinău, Moldova
 
 I build systems that collect, understand and deliver data on their own, around the clock.
 
