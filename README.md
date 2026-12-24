@@ -10,7 +10,7 @@ Ruby · Rails · Go · Python · PostgreSQL · React Native · scraping · autom
 
 **Backend:** Ruby on Rails (API mode, Action Cable, Solid Queue, GoodJob), Go, Python, PostgreSQL + PostGIS, REST and WebSocket APIs  
 **Mobile:** React Native with Expo and TypeScript (Expo Router, EAS builds), Android first  
-**Trading systems:** Binance USDⓈ-M futures API, order lifecycle and risk rules, fee- and funding-aware targets, simulators and backtests  
+**Exchange integrations:** real-time exchange APIs (REST and WebSocket), order lifecycle and risk rules, simulators and backtests  
 **Bots and automation:** Telegram bots and channels (Stars subscriptions), data pipelines, translation and OCR, video rendering with Remotion  
 **DevOps:** Linux servers (Hetzner, Vultr), Docker, Kamal, deploy scripts, logs and alerts, backups, server hardening  
 **AI-assisted development:** running several Claude Code agents in parallel through GitHub issues and PRs; shared agent rules (workflow-kit); MCP servers that cut token use  
