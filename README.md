@@ -4,7 +4,7 @@ Ruby on Rails backend engineer · Chișinău, Moldova
 
 I build systems that collect, understand and deliver data on their own, around the clock.
 
-Ruby · Rails · PostgreSQL · scraping · automation · AI agents
+Ruby · Rails · Go · PostgreSQL · React Native · scraping · automation · AI agents · AI evaluation
 
 ## Skills
 
