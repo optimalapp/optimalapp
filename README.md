@@ -13,7 +13,7 @@ Ruby · Rails · Go · Python · PostgreSQL · React Native · scraping · autom
 **Trading platform integrations:** real-time market data and order APIs (REST and WebSocket), order lifecycle and risk rules, simulators and backtests  
 **Bots and automation:** Telegram bots and channels (Stars subscriptions), data pipelines, translation and OCR, video rendering with Remotion  
 **DevOps:** Linux servers (Hetzner, Vultr), Docker, Kamal, deploy scripts, logs and alerts, backups, server hardening  
-**AI-assisted development:** running several Claude Code agents in parallel through GitHub issues and PRs; shared agent rules (workflow-kit); MCP servers that cut token use  
+**AI-assisted development:** running several Claude Code agents in parallel through GitHub issues and PRs, every change tested and reviewed; shared agent rules (workflow-kit); my own MCP servers (Go, Python) to oversee them: issue and PR digests, project status, server log digests, live agent status, PR grading against team rules, and a guarded bridge that hands tasks to agents 
 **AI evaluation:** golden test sets, rule checks and LLM-as-judge scoring, regression tracking for prompts and agents, out-of-sample testing for forecasts  
 **Practice:** tests before merge, decision records, plain-language docs, privacy by design (GDPR-based Moldovan law)  
 **Languages:** Romanian, Russian, English
